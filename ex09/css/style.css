@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 32px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #EEF3F8;
+  color: #222222;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.the-cv {
+  width: 860px;
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #FFFFFF;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.cot-trai {
+  padding: 36px 26px;
+  background: linear-gradient(180deg, #1565C0, #0d3f7a);
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  margin-bottom: 18px;
+  border-radius: 50%;
+  background-color: #FFFFFF;
+  color: #1565C0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 38px;
+  font-weight: 700;
+}
+
+.ho-ten {
+  margin: 0 0 6px;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.chuc-danh {
+  margin: 0 0 26px;
+  font-size: 13.5px;
+  font-style: italic;
+  opacity: 0.92;
+  text-align: center;
+}
+
+.lien-he {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 13.5px;
+  line-height: 2;
+}
+
+.lien-he li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bieu-tuong {
+  width: 16px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.cot-phai {
+  padding: 32px 36px;
+  background-color: #FFFFFF;
+}
+
+.muc-cv {
+  margin-bottom: 22px;
+}
+
+.muc-cv:last-child {
+  margin-bottom: 0;
+}
+
+.cot-phai h3 {
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  color: #1565C0;
+  font-size: 16px;
+  font-weight: 700;
+  border-bottom: 2px solid #e3ebf5;
+}
+
+.muc-cv p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #333333;
+}
+
+.ds-ky-nang {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ds-ky-nang li {
+  padding: 5px 14px;
+  border-radius: 999px;
+  background-color: #e8f1fb;
+  color: #1565C0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.lien-ket-ngoai a {
+  color: #1565C0;
+  text-decoration: underline;
+}
+
+.lien-ket-ngoai a:hover {
+  color: #0d3f7a;
+}
+
+@media (max-width: 720px) {
+  .the-cv {
+    grid-template-columns: 1fr;
+  }
+
+  .cot-phai {
+    padding: 24px 20px;
+  }
+}
