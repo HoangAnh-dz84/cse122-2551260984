@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 32px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #EEF2F6;
+  color: #1E293B;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.the-form {
+  width: 660px;
+  max-width: 100%;
+  border-radius: 12px;
+  background-color: #FFFFFF;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+}
+
+.the-form header {
+  padding: 20px 26px;
+  background-color: #0f766e;
+  color: #FFFFFF;
+}
+
+.the-form header h1 {
+  margin: 0 0 6px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.the-form header p {
+  margin: 0;
+  font-size: 13.5px;
+  opacity: 0.92;
+}
+
+.bieu-mau {
+  padding: 24px 26px;
+}
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.truong {
+  margin-bottom: 16px;
+}
+
+.truong label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #334155;
+}
+
+.truong input,
+.truong select,
+.truong textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #CBD5E1;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #1E293B;
+  background-color: #FFFFFF;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.truong textarea {
+  resize: vertical;
+}
+
+.truong input:focus,
+.truong select:focus,
+.truong textarea:focus {
+  outline: none;
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+.dong-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.dong-checkbox input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: #0f766e;
+  cursor: pointer;
+}
+
+.dong-checkbox label {
+  font-size: 13.5px;
+  color: #334155;
+  cursor: pointer;
+}
+
+.nhom-nut {
+  display: flex;
+  gap: 12px;
+}
+
+.nhom-nut button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.nhom-nut button:hover {
+  opacity: 0.92;
+}
+
+.nut-gui {
+  background-color: #0f766e;
+  color: #FFFFFF;
+}
+
+.nut-nhap-lai {
+  background-color: #e2e8f0;
+  color: #1E293B;
+}
+
+@media (max-width: 600px) {
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .bieu-mau {
+    padding: 20px;
+  }
+}
