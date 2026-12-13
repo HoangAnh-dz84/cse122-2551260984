@@ -1,0 +1,22 @@
+:root {
+  --container-max-width: 900px;
+  --carousel-height: 360px;
+  --carousel-height-mobile: 240px;
+  --caption-max-width: calc(100% - 2rem);
+  --surface-page: #f8f9fa;
+  --surface-card: #ffffff;
+  --border-subtle: #dee2e6;
+  --text-main: #212529;
+  --text-accent: #0d6efd;
+  --caption-bg: rgba(0, 0, 0, 0.5);
+  --caption-text: #ffffff;
+  --focus-ring: rgba(13, 110, 253, 0.25);
+}
+
+.container {
+  max-width: var(--container-max-width);
+}
+
+body.bg-1 {
+  color: var(--text-main);
+}
