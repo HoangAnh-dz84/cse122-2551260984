@@ -1,0 +1,18 @@
+:root {
+  --container-max-width: 960px;
+  --surface-page: #f8f9fa;
+  --surface-card: #ffffff;
+  --surface-table-stripe: #f8fafc;
+  --border-subtle: #dee2e6;
+  --text-main: #212529;
+  --text-muted: #495057;
+  --focus-ring: rgba(13, 110, 253, 0.25);
+}
+
+.container {
+  max-width: var(--container-max-width);
+}
+
+body.bg-1 {
+  color: var(--text-main);
+}
