@@ -62,3 +62,19 @@ body.bg-1 {
     color: var(--text-main);
   }
 }
+
+@media (max-width: 576px) {
+  .card-body.p-7 {
+    padding: 1rem !important;
+  }
+
+  .card-body > .d-flex {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .pagination {
+    flex-wrap: wrap;
+    gap: 0.25rem;
+  }
+}
