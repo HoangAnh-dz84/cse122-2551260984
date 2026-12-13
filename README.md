@@ -4,11 +4,16 @@
 
 Repository lưu trữ các bài thực hành môn **CSE122 — Phát triển ứng dụng Web cơ bản** của sinh viên Trường Đại học Thủy Lợi.
 
-- **Bài 28 (`ex28`) — Trình chiếu ảnh Carousel & Tabs**: Trang giới thiệu hành trình du lịch **“Khám phá điểm đến”** xây dựng với **Bootstrap 6 (`6.0.0-alpha.2`)**, gồm:
-  - **Carousel (`#trinh.carousel.carousel-overlay.slide`)**: Trình chiếu 3 ảnh danh thắng Việt Nam (Vịnh Hạ Long, Hang Sơn Đoòng, Thác Bản Giốc) dựa trên CSS `scroll-snap`, có chú thích phủ trên ảnh, nút điều hướng trước/sau và thanh chỉ mục.
-  - **Nav Pills & Tabs (`ul.nav.nav-pills` + `.tab-content`)**: Thanh chuyển đổi 3 tab thông tin (**Giới thiệu**, **Lịch trình**, **Chi phí**) căn giữa dưới Carousel.
-  - **CSS Custom Properties & Responsive**: Sử dụng biến `:root`, hỗ trợ `@media (prefers-color-scheme: dark)` và bố cục mobile `@media (max-width: 576px)`.
+- **Bài 30 (`ex30`) — Bảng điều khiển quản trị Admin Dashboard**: Giao diện quản trị toàn màn hình **“CSE.TLU Admin”** xây dựng với **Bootstrap 6 (`6.0.0-alpha.2`)**, gồm:
+  - **Sidebar cố định (`aside.sidebar.bg-inverse`)**: Menu dọc chuyển mục, giữ trạng thái active và hỗ trợ thu gọn responsive trên thiết bị nhỏ.
+  - **4 thẻ KPI thống kê (`.md:col-3`)**: Hiển thị số liệu Sinh viên (`128`), Đã nộp (`96`), Chưa nộp (`32`), Điểm TB (`7.8`) kèm thanh tiến độ `6px`.
+  - **Tiến độ theo chương (`.list-group.list-group-flush`)**: Danh sách 4 chương học với huy hiệu `theme-*` tương phản tự động.
 
+- **Bài 29 (`ex29`) — Bảng dữ liệu sinh viên & Phân trang**: Trang **“Bảng kết quả học tập”** sử dụng **Bootstrap 6 (`6.0.0-alpha.2`)**, gồm:
+  - **Bảng đáp ứng (`.table-responsive`)**: 5 dòng kết quả sinh viên với phần đầu bảng tối `<thead data-bs-theme="dark">` và huy hiệu trạng thái `Đạt` / `Thi lại`.
+  - **Thanh phân trang (`.pagination`)**: Nút `Trước`, trang `1`, `2`, `3`, `Sau` kèm JavaScript chuyển trạng thái `.active` và `disabled`.
+
+- **Bài 28 (`ex28`) — Trình chiếu ảnh Carousel & Tabs**: Trang **“Khám phá điểm đến”** kết hợp Carousel `scroll-snap` và Nav Pills / Tab Content.
 - **Bài 27 (`ex27`) — Danh lam thắng cảnh**: Trang lưới thẻ sản phẩm du lịch kết hợp Dialog (`<dialog>`) và Accordion (`<details>`).
 
 ## Cấu trúc thư mục
@@ -19,24 +24,31 @@ cse122-2551260984/
 ├── README.md
 ├── assets/
 │   ├── ex27-demo.png
-│   └── ex28-demo.png
+│   ├── ex28-demo.png
+│   ├── ex29-demo.png
+│   └── ex30-demo.png
 ├── ex01/ ... ex25/
 ├── ex27/
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
 │   └── images/
+├── ex28/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
 │       ├── 2-son-doong.jpg
-│       ├── 5-mekong.jpg
-│       └── 6-phong-nha.jpg
-└── ex28/
+│       └── 3-thac-ban-gioc.jpg
+├── ex29/
+│   ├── index.html
+│   └── css/
+│       └── style.css
+└── ex30/
     ├── index.html
-    ├── css/
-    │   └── style.css
-    └── images/
-        ├── 1-vinh-ha-long.jpg
-        ├── 2-son-doong.jpg
-        └── 3-thac-ban-gioc.jpg
+    └── css/
+        └── style.css
 ```
 
 ## Cách chạy
@@ -45,10 +57,16 @@ cse122-2551260984/
    ```bash
    git clone https://github.com/HoangAnh-dz84/cse122-2551260984.git
    ```
-2. Mở trực tiếp tệp `ex28/index.html` bằng trình duyệt web hiện đại (Chrome, Edge, Firefox) hoặc mở qua extension **Live Server** trong VS Code.
+2. Mở trực tiếp tệp `ex29/index.html` hoặc `ex30/index.html` (hoặc `ex28/index.html`) bằng trình duyệt web hiện đại (Chrome, Edge, Firefox) hoặc qua extension **Live Server** trong VS Code.
 3. Kết nối Internet để trình duyệt tải Bootstrap `6.0.0-alpha.2` từ CDN.
 
 ## Ảnh demo
+
+### Bài 30 — Bảng điều khiển quản trị Admin Dashboard
+![Demo Bài 30 - Bảng điều khiển quản trị Admin Dashboard](assets/ex30-demo.png)
+
+### Bài 29 — Bảng dữ liệu sinh viên & Phân trang
+![Demo Bài 29 - Bảng dữ liệu sinh viên và Phân trang](assets/ex29-demo.png)
 
 ### Bài 28 — Trình chiếu ảnh Carousel & Tabs
 ![Demo Bài 28 - Trình chiếu ảnh Carousel & Tabs](assets/ex28-demo.png)
