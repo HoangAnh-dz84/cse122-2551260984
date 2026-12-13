@@ -1,0 +1,16 @@
+# IDE and editor directories
+.qoder/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Logs and dependencies
+*.log
+node_modules/
