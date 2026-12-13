@@ -16,3 +16,13 @@
 body.bg-1 {
   color: var(--text-main);
 }
+
+.table th,
+.table td {
+  white-space: nowrap;
+}
+
+.page-link:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
