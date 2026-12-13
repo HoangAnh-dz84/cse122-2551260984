@@ -61,3 +61,28 @@
     color: var(--text-muted) !important;
   }
 }
+
+@media (max-width: 767.98px) {
+  .sidebar {
+    width: 100%;
+  }
+
+  .sidebar .nav {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    gap: 0.5rem !important;
+  }
+
+  .sidebar .nav-link {
+    width: auto !important;
+  }
+
+  main.col.p-7 {
+    padding: 1rem !important;
+  }
+
+  main .d-flex.justify-content-between {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+}
