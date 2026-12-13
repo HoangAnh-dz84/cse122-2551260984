@@ -97,5 +97,56 @@
   </main>
 
   <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module">
+    const pagination = document.querySelector('.pagination');
+    const items = Array.from(pagination.querySelectorAll('.page-item'));
+    const prevItem = items[0];
+    const nextItem = items[items.length - 1];
+    const pageItems = items.slice(1, -1);
+
+    function setActivePage(index) {
+      pageItems.forEach((item, idx) => {
+        const link = item.querySelector('.page-link');
+        const isCurrent = idx === index;
+        item.classList.toggle('active', isCurrent);
+        if (isCurrent) {
+          link.setAttribute('aria-current', 'page');
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      });
+
+      const isFirst = index === 0;
+      const isLast = index === pageItems.length - 1;
+      prevItem.classList.toggle('disabled', isFirst);
+      prevItem.querySelector('.page-link').setAttribute('aria-disabled', String(isFirst));
+      nextItem.classList.toggle('disabled', isLast);
+      nextItem.querySelector('.page-link').setAttribute('aria-disabled', String(isLast));
+    }
+
+    pagination.addEventListener('click', (event) => {
+      const link = event.target.closest('.page-link');
+      if (!link) return;
+      event.preventDefault();
+
+      const item = link.closest('.page-item');
+      if (item.classList.contains('disabled')) return;
+
+      const currentIndex = pageItems.findIndex((el) => el.classList.contains('active'));
+      if (item === prevItem && currentIndex > 0) {
+        setActivePage(currentIndex - 1);
+        return;
+      }
+      if (item === nextItem && currentIndex < pageItems.length - 1) {
+        setActivePage(currentIndex + 1);
+        return;
+      }
+
+      const targetIndex = pageItems.indexOf(item);
+      if (targetIndex !== -1) {
+        setActivePage(targetIndex);
+      }
+    });
+  </script>
 </body>
 </html>
