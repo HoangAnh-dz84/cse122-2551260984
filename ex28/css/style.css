@@ -35,3 +35,33 @@ body.bg-1 {
   outline: 3px solid var(--focus-ring);
   outline-offset: 2px;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface-page: #0f172a;
+    --surface-card: #1e293b;
+    --border-subtle: #334155;
+    --text-main: #f1f5f9;
+    --text-accent: #60a5fa;
+    --focus-ring: rgba(96, 165, 250, 0.35);
+  }
+
+  body.bg-1 {
+    background-color: var(--surface-page) !important;
+    color: var(--text-main);
+  }
+
+  .fg-primary {
+    color: var(--text-accent) !important;
+  }
+
+  .tab-content.bg-body {
+    background-color: var(--surface-card) !important;
+    border-color: var(--border-subtle) !important;
+    color: var(--text-main);
+  }
+
+  .nav-pills .nav-link:not(.active) {
+    color: var(--text-main);
+  }
+}
