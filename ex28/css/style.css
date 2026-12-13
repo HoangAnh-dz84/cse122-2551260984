@@ -20,3 +20,18 @@
 body.bg-1 {
   color: var(--text-main);
 }
+
+.carousel-item img {
+  height: var(--carousel-height);
+  object-fit: cover;
+}
+
+.carousel-item .position-absolute {
+  width: max-content;
+  max-width: var(--caption-max-width);
+}
+
+.nav-pills .nav-link:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
