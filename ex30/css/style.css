@@ -1,0 +1,19 @@
+:root {
+  --sidebar-width: 230px;
+  --progress-height: 6px;
+  --surface-page: #f8f9fa;
+  --surface-card: #ffffff;
+  --border-subtle: #dee2e6;
+  --text-main: #212529;
+  --text-muted: #6c757d;
+  --sidebar-hover-bg: rgba(255, 255, 255, 0.08);
+  --focus-ring: rgba(13, 110, 253, 0.35);
+}
+
+.sidebar {
+  width: var(--sidebar-width);
+}
+
+.progress {
+  --bs-progress-height: var(--progress-height);
+}
