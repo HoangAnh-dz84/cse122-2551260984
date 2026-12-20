@@ -15,6 +15,7 @@ Repository lưu trữ các bài thực hành môn **CSE122 — Phát triển ứ
 
 - **Bài 28 (`ex28`) — Trình chiếu ảnh Carousel & Tabs**: Trang **“Khám phá điểm đến”** kết hợp Carousel `scroll-snap` và Nav Pills / Tab Content.
 - **Bài 27 (`ex27`) — Danh lam thắng cảnh**: Trang lưới thẻ sản phẩm du lịch kết hợp Dialog (`<dialog>`) và Accordion (`<details>`).
+- **Bài 26 (`ex26`) — Biểu mẫu đăng ký CLB Lập trình Web**: Form đăng ký sử dụng **Bootstrap 5 (`5.3.3`)**, HTML5 ngữ nghĩa (`<main>`, `<article>`, `<header>`, `<fieldset>`/`<legend>`), biến CSS `:root` hỗ trợ chế độ tối (`prefers-color-scheme: dark`), `<select id="className">` có option mặc định `-- Chọn lớp --`, kiểm tra hợp lệ bằng JavaScript và escape dữ liệu tránh XSS.
 
 ## Cấu trúc thư mục
 
@@ -23,11 +24,18 @@ cse122-2551260984/
 ├── .gitignore
 ├── README.md
 ├── assets/
+│   ├── ex26-demo.png
 │   ├── ex27-demo.png
 │   ├── ex28-demo.png
 │   ├── ex29-demo.png
 │   └── ex30-demo.png
 ├── ex01/ ... ex25/
+├── ex26/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
 ├── ex27/
 │   ├── index.html
 │   ├── css/
@@ -57,8 +65,8 @@ cse122-2551260984/
    ```bash
    git clone https://github.com/HoangAnh-dz84/cse122-2551260984.git
    ```
-2. Mở trực tiếp tệp `ex29/index.html` hoặc `ex30/index.html` (hoặc `ex28/index.html`) bằng trình duyệt web hiện đại (Chrome, Edge, Firefox) hoặc qua extension **Live Server** trong VS Code.
-3. Kết nối Internet để trình duyệt tải Bootstrap `6.0.0-alpha.2` từ CDN.
+2. Mở trực tiếp tệp `ex26/index.html` (hoặc `ex29/index.html`, `ex30/index.html`, `ex28/index.html`) bằng trình duyệt web hiện đại (Chrome, Edge, Firefox) hoặc qua extension **Live Server** trong VS Code.
+3. Kết nối Internet để trình duyệt tải Bootstrap (`5.3.3` cho `ex26`, `6.0.0-alpha.2` cho `ex29`/`ex30`) từ CDN.
 
 ## Ảnh demo
 
@@ -73,6 +81,9 @@ cse122-2551260984/
 
 ### Bài 27 — Danh lam thắng cảnh
 ![Demo Bài 27 - Danh lam thắng cảnh](assets/ex27-demo.png)
+
+### Bài 26 — Biểu mẫu đăng ký CLB Lập trình Web
+![Demo Bài 26 - Biểu mẫu đăng ký CLB Lập trình Web](assets/ex26-demo.png)
 
 ## Tác giả
 
