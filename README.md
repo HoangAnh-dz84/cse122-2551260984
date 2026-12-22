@@ -1,72 +1,83 @@
-# CSE122 — Phát triển ứng dụng Web cơ bản
+# Bài tập thực hành Nền tảng Phát triển Web (CSE122)
 
-## Giới thiệu
+Kho lưu trữ đầy đủ 30 bài thực hành học phần **Nền tảng Phát triển Web (CSE122)** của sinh viên Trường Đại học Thủy Lợi, bao gồm các bài tập xây dựng giao diện bằng HTML5, CSS3, SVG Filter, JavaScript (ES6+), Bootstrap 5.3 và Bootstrap 6.0 alpha 2.
 
-Repository lưu trữ các bài thực hành môn **CSE122 — Phát triển ứng dụng Web cơ bản** của sinh viên Trường Đại học Thủy Lợi.
+## Công nghệ chính
 
-- **Bài 30 (`ex30`) — Bảng điều khiển quản trị Admin Dashboard**: Giao diện quản trị toàn màn hình **“CSE.TLU Admin”** xây dựng với **Bootstrap 6 (`6.0.0-alpha.2`)**, gồm:
-  - **Sidebar cố định (`aside.sidebar.bg-inverse`)**: Menu dọc chuyển mục, giữ trạng thái active và hỗ trợ thu gọn responsive trên thiết bị nhỏ.
-  - **4 thẻ KPI thống kê (`.md:col-3`)**: Hiển thị số liệu Sinh viên (`128`), Đã nộp (`96`), Chưa nộp (`32`), Điểm TB (`7.8`) kèm thanh tiến độ `6px`.
-  - **Tiến độ theo chương (`.list-group.list-group-flush`)**: Danh sách 4 chương học với huy hiệu `theme-*` tương phản tự động.
+- **HTML5 & SVG:** Thẻ ngữ nghĩa (`main`, `article`, `section`, `header`, `nav`, `aside`, `footer`, `figure`/`figcaption`, `dialog`, `details`/`summary`), bảng dữ liệu, biểu mẫu và bộ lọc SVG nội tuyến (`ex20`).
+- **CSS3:** Biến CSS (`:root`), Flexbox, CSS Grid & `grid-template-areas`, CSS Multi-column, Float + Clearfix, `filter`/`transform`, pseudo-element `::first-letter`, responsive `@media` query, chế độ tối `prefers-color-scheme: dark`, hỗ trợ `prefers-reduced-motion` và `@media print`.
+- **JavaScript (ES6+):** Thao tác DOM an toàn (`createElement`, `textContent`, `DocumentFragment`), bộ phân tích biểu thức toán học (`ex15`), xử lý sự kiện & event delegation, kiểm tra tính hợp lệ biểu mẫu phía client, `localStorage`, `Intl.DateTimeFormat`, chống XSS khi chèn HTML.
+- **Bootstrap:** Bootstrap 5.3.3 (`ex25`, `ex26`) và Bootstrap 6.0.0-alpha.2 (`ex27`–`ex30`) qua CDN.
 
-- **Bài 29 (`ex29`) — Bảng dữ liệu sinh viên & Phân trang**: Trang **“Bảng kết quả học tập”** sử dụng **Bootstrap 6 (`6.0.0-alpha.2`)**, gồm:
-  - **Bảng đáp ứng (`.table-responsive`)**: 5 dòng kết quả sinh viên với phần đầu bảng tối `<thead data-bs-theme="dark">` và huy hiệu trạng thái `Đạt` / `Thi lại`.
-  - **Thanh phân trang (`.pagination`)**: Nút `Trước`, trang `1`, `2`, `3`, `Sau` kèm JavaScript chuyển trạng thái `.active` và `disabled`.
+## Danh sách bài tập hiện có
 
-- **Bài 28 (`ex28`) — Trình chiếu ảnh Carousel & Tabs**: Trang **“Khám phá điểm đến”** kết hợp Carousel `scroll-snap` và Nav Pills / Tab Content.
-- **Bài 27 (`ex27`) — Danh lam thắng cảnh**: Trang lưới thẻ sản phẩm du lịch kết hợp Dialog (`<dialog>`) và Accordion (`<details>`).
-- **Bài 26 (`ex26`) — Biểu mẫu đăng ký CLB Lập trình Web**: Form đăng ký sử dụng **Bootstrap 5 (`5.3.3`)**, HTML5 ngữ nghĩa (`<main>`, `<article>`, `<header>`, `<fieldset>`/`<legend>`), biến CSS `:root` hỗ trợ chế độ tối (`prefers-color-scheme: dark`), `<select id="className">` có option mặc định `-- Chọn lớp --`, kiểm tra hợp lệ bằng JavaScript và escape dữ liệu tránh XSS.
+| Thư mục | Tên bài | Kỹ thuật nổi bật |
+| :--- | :--- | :--- |
+| [ex01](ex01/) | Trang thơ "Bốn mùa" | Biến CSS, Flexbox căn giữa, font serif, kẻ ngang `<hr>` |
+| [ex02](ex02/) | Quảng cáo tour du lịch "Hành trình Trung Hoa" | Gradient nền, `float` ảnh + clearfix, responsive |
+| [ex03](ex03/) | Vịnh Hạ Long – Kỳ quan thiên nhiên thế giới | Hộp sapo, drop cap (`::first-letter`), `float` ảnh |
+| [ex04](ex04/) | Đà Nẵng – Thành phố đáng sống | Ảnh banner `object-fit: cover`, drop cap, heading nhấn |
+| [ex05](ex05/) | Công ty Hoa tươi Nhân Ái | CSS Grid 2 cột, `list-style-type` (`square`, `circle`) |
+| [ex06](ex06/) | Các món ngon Hà Nội | Bảng `thead`/`tbody`, tô màu xen kẽ `nth-child(even)` |
+| [ex07](ex07/) | Khuyến mãi dầu gội Double Rich | Grid 3 cột có vạch ngăn, `float` sản phẩm, 2 breakpoint |
+| [ex08](ex08/) | Trang tin "Ai? Cái gì? Ở đâu?" | Menu neo nội bộ, `scroll-behavior: smooth`, reduced motion |
+| [ex09](ex09/) | CV Online – Nguyễn Văn An | Bố cục 2 cột, avatar tròn, danh sách kỹ năng dạng pill |
+| [ex10](ex10/) | Biểu mẫu "Liên hệ với chúng tôi" | Form HTML5 (`required`, `email`, `tel`, `select`, `textarea`) |
+| [ex11](ex11/) | Thư viện ảnh Việt Nam | Lưới 3→2→1 cột, thẻ `<figure>` & `<figcaption>` |
+| [ex12](ex12/) | Ứng dụng In lịch tờ theo Ngày – Tháng – Năm | JS `Date` & `Intl.DateTimeFormat`, kiểm tra ngày hợp lệ, dark mode |
+| [ex13](ex13/) | Đồng hồ số điện tử thời gian thực | Ảnh GIF chữ số, `setInterval`, `@keyframes blink`, `pixelated` |
+| [ex14](ex14/) | 6 kỳ quan thiên nhiên Việt Nam | Render DOM từ dữ liệu JS, `DocumentFragment`, `<noscript>` |
+| [ex15](ex15/) | Máy tính bỏ túi đơn giản (Calculator) | Parser biểu thức an toàn (không dùng `eval`), phím cứng, Grid 4×5 |
+| [ex16](ex16/) | Quản lý danh sách việc cần làm (To-do List) | Quản lý state JS, event delegation, đếm việc còn lại động |
+| [ex17](ex17/) | Kiểm tra dữ liệu biểu mẫu bằng JavaScript | Form `novalidate`, regex email, phản hồi realtime & ARIA |
+| [ex18](ex18/) | Bông điên điển – Món ngon mùa nước nổi | Grid 2 cột, drop cap, `<aside>` multi-column, `@media print` |
+| [ex19](ex19/) | Mũi Né – Huyền bí và quyến rũ | Grid 2 cột, `text-shadow` đa lớp, khung viền nét đứt |
+| [ex20](ex20/) | Phòng thí nghiệm hiệu ứng ảnh CSS3 & SVG Filter | 13 hiệu ứng `filter`/`transform` + SVG `<feTurbulence>`, phím mũi tên |
+| [ex21](ex21/) | Hệ thống bài tập Lập trình Web | CSS Grid Areas 4 vùng, menu gradient, responsive & in ấn |
+| [ex22](ex22/) | Chuyển đổi giao diện Sáng / Tối | CSS Variables + `.toi`, `role="switch"`, lưu `localStorage` |
+| [ex23](ex23/) | Thư viện ảnh — Hiệu ứng Hover | Hover zoom (`scale(1.12)`), lớp phủ gradient, focus bàn phím |
+| [ex24](ex24/) | Bảng giá khoá học (Pricing Table) | Grid 3 cột + Flexbox căn đáy, gói nổi bật `.hot`, `tabular-nums` |
+| [ex25](ex25/) | Trang du lịch CSE.TLU Travel | Bootstrap 5.3 Navbar co giãn, Grid 12 cột, Card đều chiều cao |
+| [ex26](ex26/) | Form đăng ký CLB Lập trình Web | Bootstrap 5.3 Validation + JS `escapeHtml`, dark mode |
+| [ex27](ex27/) | Danh lam thắng cảnh | Bootstrap 6 alpha 2 Card, Accordion (`<details>`), `<dialog>` |
+| [ex28](ex28/) | Khám phá điểm đến | Bootstrap 6 alpha 2 Carousel tự chạy & Nav Pills/Tabs |
+| [ex29](ex29/) | Bảng kết quả học tập | Bootstrap 6 alpha 2 Table responsive, Badge & Pagination JS |
+| [ex30](ex30/) | Bảng điều khiển CSE.TLU Admin | Bootstrap 6 alpha 2 Sidebar, KPI Cards, Progress bar |
 
-## Cấu trúc thư mục
+## Cách tổ chức từng bài
 
 ```text
 cse122-2551260984/
+├── .gitattributes
 ├── .gitignore
 ├── README.md
-├── assets/
-│   ├── ex26-demo.png
-│   ├── ex27-demo.png
-│   ├── ex28-demo.png
-│   ├── ex29-demo.png
-│   └── ex30-demo.png
-├── ex01/ ... ex25/
-├── ex26/
-│   ├── index.html
-│   ├── css/
-│   │   └── style.css
-│   └── js/
-│       └── script.js
-├── ex27/
-│   ├── index.html
-│   ├── css/
-│   │   └── style.css
-│   └── images/
-├── ex28/
-│   ├── index.html
-│   ├── css/
-│   │   └── style.css
-│   └── images/
-│       ├── 1-vinh-ha-long.jpg
-│       ├── 2-son-doong.jpg
-│       └── 3-thac-ban-gioc.jpg
-├── ex29/
-│   ├── index.html
-│   └── css/
-│       └── style.css
-└── ex30/
-    ├── index.html
-    └── css/
-        └── style.css
+├── Anh/            # Tài nguyên hình ảnh chung
+├── assets/         # Ảnh demo các bài Bootstrap (ex26–ex30)
+├── bai02/          # Tài liệu/bài tập bổ sung
+└── ex01/ ... ex30/
+    ├── index.html      # Trang chính của bài tập
+    ├── css/
+    │   └── style.css   # Định dạng CSS riêng
+    ├── js/
+    │   └── script.js   # Mã JavaScript (nếu có)
+    ├── images/         # Hình ảnh minh họa & ảnh preview (nếu có)
+    └── README.md       # Mô tả và hướng dẫn chạy từng bài
 ```
 
-## Cách chạy
+## Cách chạy bài tập
 
-1. Clone hoặc tải repository về máy:
+1. Clone repository về máy:
    ```bash
    git clone https://github.com/HoangAnh-dz84/cse122-2551260984.git
+   cd cse122-2551260984
    ```
-2. Mở trực tiếp tệp `ex26/index.html` (hoặc `ex29/index.html`, `ex30/index.html`, `ex28/index.html`) bằng trình duyệt web hiện đại (Chrome, Edge, Firefox) hoặc qua extension **Live Server** trong VS Code.
-3. Kết nối Internet để trình duyệt tải Bootstrap (`5.3.3` cho `ex26`, `6.0.0-alpha.2` cho `ex29`/`ex30`) từ CDN.
+2. Mở trực tiếp tệp `exNN/index.html` bằng trình duyệt, dùng tiện ích **Live Server** trên VS Code, hoặc chạy máy chủ tĩnh bằng Python:
+   ```bash
+   python -m http.server 8000
+   ```
+   Sau đó truy cập `http://localhost:8000/ex01/` (thay `ex01` bằng thư mục bài muốn xem).
+
+> Lưu ý: Các bài `ex25`–`ex30` tải Bootstrap qua CDN nên cần kết nối Internet khi mở.
 
 ## Ảnh demo
 
@@ -85,10 +96,10 @@ cse122-2551260984/
 ### Bài 26 — Biểu mẫu đăng ký CLB Lập trình Web
 ![Demo Bài 26 - Biểu mẫu đăng ký CLB Lập trình Web](assets/ex26-demo.png)
 
-## Tác giả
+## Thông tin sinh viên
 
 - **Họ và tên:** Nguyễn Thế Hoàng Anh
-- **Mã sinh viên:** 2551260984
-- **Lớp:** K67 Trí tuệ nhân tạo 02 (`CSE122-67TTNT02`)
+- **Lớp:** 67TTNT2 (`CSE122-67TTNT02`)
+- **MSV:** 2551260984
 - **Email:** nguyenthehoanganh0804@gmail.com
 - **GitHub:** [HoangAnh-dz84](https://github.com/HoangAnh-dz84)
